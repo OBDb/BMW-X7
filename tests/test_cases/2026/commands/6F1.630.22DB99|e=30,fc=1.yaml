@@ -1,0 +1,29 @@
+command_id: 6F1.630.22DB99|e=30,fc=1
+test_cases:
+- expected_values:
+    X7_STEER_TQ: 0.25781
+  response: 630F10662DB99002100
+- expected_values:
+    X7_STEER_TQ: 0.63281
+  response: 630F10662DB99005100
+- expected_values:
+    X7_STEER_TQ: 1.21094
+  response: 630F10662DB99009B00
+- expected_values:
+    X7_STEER_TQ: 1.30469
+  response: 630F10662DB9900A700
+- expected_values:
+    X7_STEER_TQ: 1.70312
+  response: 630F10662DB9900DA00
+- expected_values:
+    X7_STEER_TQ: 6.75781
+  response: 630F10662DB99036100
+- expected_values:
+    X7_STEER_TQ: -2.05469
+  response: 630F10662DB99FEF900
+- expected_values:
+    X7_STEER_TQ: -1.76562
+  response: 630F10662DB99FF1E00
+- expected_values:
+    X7_STEER_TQ: -1.67969
+  response: 630F10662DB99FF2900

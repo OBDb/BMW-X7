@@ -1,0 +1,29 @@
+command_id: 6F1.618.22442F|e=18,fc=1
+test_cases:
+- expected_values:
+    X7_ENG_TQ_6F1: 3
+  response: 618F10562442F0003
+- expected_values:
+    X7_ENG_TQ_6F1: 12
+  response: 618F10562442F000C
+- expected_values:
+    X7_ENG_TQ_6F1: 20
+  response: 618F10562442F0014
+- expected_values:
+    X7_ENG_TQ_6F1: 72
+  response: 618F10562442F0048
+- expected_values:
+    X7_ENG_TQ_6F1: 73
+  response: 618F10562442F0049
+- expected_values:
+    X7_ENG_TQ_6F1: 65507
+  response: 618F10562442FFFE3
+- expected_values:
+    X7_ENG_TQ_6F1: 65531
+  response: 618F10562442FFFFB
+- expected_values:
+    X7_ENG_TQ_6F1: 65532
+  response: 618F10562442FFFFC
+- expected_values:
+    X7_ENG_TQ_6F1: 65533
+  response: 618F10562442FFFFD
