@@ -1,8 +1,8 @@
 command_id: 6F1.612.224A2D|e=12,fc=1
 test_cases:
 - expected_values:
-    X7_MAP: 73.24219
-  response: 612F105624A2D249F
+    X7_MAP: 72.63281
+  response: 612F105624A2D2451
 - expected_values:
     X7_MAP: 73.8125
   response: 612F105624A2D24E8
@@ -10,5 +10,5 @@ test_cases:
     X7_MAP: 74.09375
   response: 612F105624A2D250C
 - expected_values:
-    X7_MAP: 82.27344
-  response: 612F105624A2D2923
+    X7_MAP: 82.21094
+  response: 612F105624A2D291B

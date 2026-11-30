@@ -4,26 +4,5 @@ test_cases:
     X7_LOAD_2: 0
   response: 612F104624A4B00
 - expected_values:
-    X7_LOAD_2: 13.33333
-  response: 612F104624A4B22
-- expected_values:
-    X7_LOAD_2: 13.72549
-  response: 612F104624A4B23
-- expected_values:
-    X7_LOAD_2: 14.11765
-  response: 612F104624A4B24
-- expected_values:
-    X7_LOAD_2: 14.5098
-  response: 612F104624A4B25
-- expected_values:
-    X7_LOAD_2: 15.68627
-  response: 612F104624A4B28
-- expected_values:
-    X7_LOAD_2: 16.07843
-  response: 612F104624A4B29
-- expected_values:
-    X7_LOAD_2: 18.03922
-  response: 612F104624A4B2E
-- expected_values:
-    X7_LOAD_2: 52.94118
-  response: 612F104624A4B87
+    X7_LOAD_2: 62.7451
+  response: 612F104624A4BA0

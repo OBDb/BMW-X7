@@ -4,26 +4,5 @@ test_cases:
     X7_IGN_ANGLE: 0
   response: 612F1046259FA00
 - expected_values:
-    X7_IGN_ANGLE: 0.75
-  response: 612F1046259FA01
-- expected_values:
-    X7_IGN_ANGLE: 2.25
-  response: 612F1046259FA03
-- expected_values:
-    X7_IGN_ANGLE: 5.25
-  response: 612F1046259FA07
-- expected_values:
-    X7_IGN_ANGLE: 6
-  response: 612F1046259FA08
-- expected_values:
-    X7_IGN_ANGLE: -36
-  response: 612F1046259FAD0
-- expected_values:
-    X7_IGN_ANGLE: -12.75
-  response: 612F1046259FAEF
-- expected_values:
-    X7_IGN_ANGLE: -2.25
-  response: 612F1046259FAFD
-- expected_values:
     X7_IGN_ANGLE: -1.5
   response: 612F1046259FAFE

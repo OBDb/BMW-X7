@@ -1,11 +1,11 @@
 command_id: 6F1.612.22582F|e=12,fc=1
 test_cases:
 - expected_values:
+    X7_CAT_T: -273.15
+  response: 612F10562582F0000
+- expected_values:
     X7_CAT_T: 58.15
   response: 612F10562582F0CF1
-- expected_values:
-    X7_CAT_T: 419.45
-  response: 612F10562582F1B0E
 - expected_values:
     X7_CAT_T: 562.95
   response: 612F10562582F20A9

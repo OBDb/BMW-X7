@@ -13,12 +13,6 @@ test_cases:
     612F12100DC00000094
     612F122FA0B0008FFFF
 - expected_values:
-    X7_LAMBDA: 0
-  response: |-
-    612F1100F62400B00E3
-    612F12100E100000093
-    612F122FA100008FFFF
-- expected_values:
     X7_LAMBDA: 0.77
   response: |-
     612F1100F62400B00E6
@@ -45,6 +39,18 @@ test_cases:
 - expected_values:
     X7_LAMBDA: 0
   response: |-
+    612F1100F62400B0184
+    612F121018001000091
+    612F122FAB80008FFFF
+- expected_values:
+    X7_LAMBDA: 0
+  response: |-
     612F1100F62400B06CC
     612F12106C80000008A
     612F122FFFF0008FFFF
+- expected_values:
+    X7_LAMBDA: 0
+  response: |-
+    612F1100F62400B06CC
+    612F12106D40000008A
+    612F122000B0008FFFF

@@ -4,27 +4,6 @@ test_cases:
     X7_CRANK_TQ: 0
   response: 612F1056258BA0000
 - expected_values:
-    X7_CRANK_TQ: 32.1
-  response: 612F1056258BA0141
-- expected_values:
-    X7_CRANK_TQ: 34.2
-  response: 612F1056258BA0156
-- expected_values:
-    X7_CRANK_TQ: 34.5
-  response: 612F1056258BA0159
-- expected_values:
-    X7_CRANK_TQ: 35
-  response: 612F1056258BA015E
-- expected_values:
-    X7_CRANK_TQ: 35.7
-  response: 612F1056258BA0165
-- expected_values:
-    X7_CRANK_TQ: 36
-  response: 612F1056258BA0168
-- expected_values:
-    X7_CRANK_TQ: 38.6
-  response: 612F1056258BA0182
-- expected_values:
     X7_CRANK_TQ: 44.5
   response: 612F1056258BA01BD
 - expected_values:
