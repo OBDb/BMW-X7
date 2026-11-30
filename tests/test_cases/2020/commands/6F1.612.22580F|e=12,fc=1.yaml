@@ -18,3 +18,9 @@ test_cases:
 - expected_values:
     X7_IAT_DME: 25.5
   response: 612F10462580F62
+- expected_values:
+    X7_IAT_DME: 26.25
+  response: 612F10462580F63
+- expected_values:
+    X7_IAT_DME: 27.75
+  response: 612F10462580F65

@@ -314,8 +314,17 @@ unsupported_commands_by_ecu:
   - 7E0.019E:EXH_RATE
   - 7E0.01A6:ODO
   "7E2":
+  - 7E2.7EA.0105
+  - 7E2.7EA.010C
+  - 7E2.7EA.010D
+  - 7E2.7EA.0111
   - 7E2.7EA.012F
   - 7E2.7EA.0131
   - 7E2.7EA.0134
   - 7E2.7EA.0143
   - 7E2.7EA.0144
+  "7E7":
+  - 7E7.7EF.0105
+  - 7E7.7EF.010C
+  - 7E7.7EF.010D
+  - 7E7.7EF.0111

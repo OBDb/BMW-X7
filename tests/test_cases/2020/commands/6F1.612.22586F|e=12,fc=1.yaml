@@ -1,14 +1,14 @@
 command_id: 6F1.612.22586F|e=12,fc=1
 test_cases:
 - expected_values:
-    X7_EOP: 0.886
-  response: 612F10562586F0376
+    X7_EOP: 0.885
+  response: 612F10562586F0375
 - expected_values:
     X7_EOP: 3.075
   response: 612F10562586F0C03
 - expected_values:
-    X7_EOP: 4.426
-  response: 612F10562586F114A
-- expected_values:
     X7_EOP: 4.582
   response: 612F10562586F11E6
+- expected_values:
+    X7_EOP: 4.636
+  response: 612F10562586F121C

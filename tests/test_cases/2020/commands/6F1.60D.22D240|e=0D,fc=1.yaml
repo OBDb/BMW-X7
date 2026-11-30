@@ -4,5 +4,14 @@ test_cases:
     X7_VSS_INSTR: 0
   response: 60DF10562D2400000
 - expected_values:
+    X7_VSS_INSTR: 16
+  response: 60DF10562D2400010
+- expected_values:
+    X7_VSS_INSTR: 26
+  response: 60DF10562D240001A
+- expected_values:
     X7_VSS_INSTR: 28
   response: 60DF10562D240001C
+- expected_values:
+    X7_VSS_INSTR: 55
+  response: 60DF10562D2400037

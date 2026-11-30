@@ -4,8 +4,8 @@ test_cases:
     X7_IGN_TIMING_3: 0.1
   response: 612F105624A4C0001
 - expected_values:
-    X7_IGN_TIMING_3: -36.5
-  response: 612F105624A4CFE93
-- expected_values:
     X7_IGN_TIMING_3: -12.7
   response: 612F105624A4CFF81
+- expected_values:
+    X7_IGN_TIMING_3: -0.1
+  response: 612F105624A4CFFFF
