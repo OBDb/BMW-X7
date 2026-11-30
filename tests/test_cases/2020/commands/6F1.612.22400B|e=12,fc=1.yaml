@@ -1,0 +1,50 @@
+command_id: 6F1.612.22400B|e=12,fc=1
+test_cases:
+- expected_values:
+    X7_LAMBDA: 0.19
+  response: |-
+    612F1100F62400B00DF
+    612F12100DF00130093
+    612F122FA0D0008FFFF
+- expected_values:
+    X7_LAMBDA: 0
+  response: |-
+    612F1100F62400B00E0
+    612F12100DC00000094
+    612F122FA0B0008FFFF
+- expected_values:
+    X7_LAMBDA: 0
+  response: |-
+    612F1100F62400B00E3
+    612F12100E100000093
+    612F122FA100008FFFF
+- expected_values:
+    X7_LAMBDA: 0.77
+  response: |-
+    612F1100F62400B00E6
+    612F12100E7004D0093
+    612F122FA150008FFFF
+- expected_values:
+    X7_LAMBDA: 0
+  response: |-
+    612F1100F62400B00F2
+    612F12100F100000093
+    612F122FA200008FFFF
+- expected_values:
+    X7_LAMBDA: 0.41
+  response: |-
+    612F1100F62400B010B
+    612F121010D00290093
+    612F122FA3C0008FFFF
+- expected_values:
+    X7_LAMBDA: 0.2
+  response: |-
+    612F1100F62400B010D
+    612F12101070314008E
+    612F122FA360008FFFF
+- expected_values:
+    X7_LAMBDA: 0
+  response: |-
+    612F1100F62400B06CC
+    612F12106CC00000085
+    612F122FFFB0008FFFF

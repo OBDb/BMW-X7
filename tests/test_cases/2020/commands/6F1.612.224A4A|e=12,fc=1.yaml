@@ -1,0 +1,32 @@
+command_id: 6F1.612.224A4A|e=12,fc=1
+test_cases:
+- expected_values:
+    X7_IGN_TIMING_2: 0.1
+  response: 612F105624A4A0001
+- expected_values:
+    X7_IGN_TIMING_2: 0.3
+  response: 612F105624A4A0003
+- expected_values:
+    X7_IGN_TIMING_2: 4.7
+  response: 612F105624A4A002F
+- expected_values:
+    X7_IGN_TIMING_2: 5.5
+  response: 612F105624A4A0037
+- expected_values:
+    X7_IGN_TIMING_2: 5.6
+  response: 612F105624A4A0038
+- expected_values:
+    X7_IGN_TIMING_2: 5.7
+  response: 612F105624A4A0039
+- expected_values:
+    X7_IGN_TIMING_2: 6.1
+  response: 612F105624A4A003D
+- expected_values:
+    X7_IGN_TIMING_2: 7.1
+  response: 612F105624A4A0047
+- expected_values:
+    X7_IGN_TIMING_2: 7.2
+  response: 612F105624A4A0048
+- expected_values:
+    X7_IGN_TIMING_2: -14
+  response: 612F105624A4AFF74

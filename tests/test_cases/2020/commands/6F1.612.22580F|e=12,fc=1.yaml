@@ -1,0 +1,14 @@
+command_id: 6F1.612.22580F|e=12,fc=1
+test_cases:
+- expected_values:
+    X7_IAT_DME: 9.75
+  response: 612F10462580F4D
+- expected_values:
+    X7_IAT_DME: 10.5
+  response: 612F10462580F4E
+- expected_values:
+    X7_IAT_DME: 11.25
+  response: 612F10462580F4F
+- expected_values:
+    X7_IAT_DME: 12
+  response: 612F10462580F50

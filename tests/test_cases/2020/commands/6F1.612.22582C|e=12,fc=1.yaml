@@ -1,0 +1,29 @@
+command_id: 6F1.612.22582C|e=12,fc=1
+test_cases:
+- expected_values:
+    X7_LAMBDA_2: 0.92651
+  response: 612F10562582C0ED3
+- expected_values:
+    X7_LAMBDA_2: 0.97729
+  response: 612F10562582C0FA3
+- expected_values:
+    X7_LAMBDA_2: 0.97949
+  response: 612F10562582C0FAC
+- expected_values:
+    X7_LAMBDA_2: 0.98071
+  response: 612F10562582C0FB1
+- expected_values:
+    X7_LAMBDA_2: 0.98315
+  response: 612F10562582C0FBB
+- expected_values:
+    X7_LAMBDA_2: 0.98364
+  response: 612F10562582C0FBD
+- expected_values:
+    X7_LAMBDA_2: 0.99048
+  response: 612F10562582C0FD9
+- expected_values:
+    X7_LAMBDA_2: 0.99756
+  response: 612F10562582C0FF6
+- expected_values:
+    X7_LAMBDA_2: 1.01123
+  response: 612F10562582C102E

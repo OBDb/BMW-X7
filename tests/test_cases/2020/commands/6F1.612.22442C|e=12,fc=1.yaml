@@ -1,0 +1,11 @@
+command_id: 6F1.612.22442C|e=12,fc=1
+test_cases:
+- expected_values:
+    X7_OIL_LEVEL: 91
+  response: 612F10462442C5B
+- expected_values:
+    X7_OIL_LEVEL: 92
+  response: 612F10462442C5C
+- expected_values:
+    X7_OIL_LEVEL: 97
+  response: 612F10462442C61

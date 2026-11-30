@@ -1,0 +1,32 @@
+command_id: 6F1.612.22582F|e=12,fc=1
+test_cases:
+- expected_values:
+    X7_CAT_T: 429.65
+  response: 612F10562582F1B74
+- expected_values:
+    X7_CAT_T: 436.65
+  response: 612F10562582F1BBA
+- expected_values:
+    X7_CAT_T: 447.75
+  response: 612F10562582F1C29
+- expected_values:
+    X7_CAT_T: 455.15
+  response: 612F10562582F1C73
+- expected_values:
+    X7_CAT_T: 459.65
+  response: 612F10562582F1CA0
+- expected_values:
+    X7_CAT_T: 464.85
+  response: 612F10562582F1CD4
+- expected_values:
+    X7_CAT_T: 473.85
+  response: 612F10562582F1D2E
+- expected_values:
+    X7_CAT_T: 480.65
+  response: 612F10562582F1D72
+- expected_values:
+    X7_CAT_T: 486.65
+  response: 612F10562582F1DAE
+- expected_values:
+    X7_CAT_T: 562.95
+  response: 612F10562582F20A9

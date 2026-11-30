@@ -1,0 +1,17 @@
+command_id: 6F1.612.224201|e=12,fc=1
+test_cases:
+- expected_values:
+    X7_BARO: 82.79688
+  response: 612F10562420152CC
+- expected_values:
+    X7_BARO: 82.80078
+  response: 612F10562420152CD
+- expected_values:
+    X7_BARO: 82.80469
+  response: 612F10562420152CE
+- expected_values:
+    X7_BARO: 82.80859
+  response: 612F10562420152CF
+- expected_values:
+    X7_BARO: 82.8125
+  response: 612F10562420152D0

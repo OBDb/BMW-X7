@@ -1,0 +1,17 @@
+command_id: 6F1.612.224205|e=12,fc=1
+test_cases:
+- expected_values:
+    X7_BOOST_P: 82.76562
+  response: 612F1056242052962
+- expected_values:
+    X7_BOOST_P: 82.77344
+  response: 612F1056242052963
+- expected_values:
+    X7_BOOST_P: 82.78125
+  response: 612F1056242052964
+- expected_values:
+    X7_BOOST_P: 82.78906
+  response: 612F1056242052965
+- expected_values:
+    X7_BOOST_P: 83.14844
+  response: 612F1056242052993
