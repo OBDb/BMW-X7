@@ -1,0 +1,26 @@
+command_id: 6F1.612.2257C3|e=12,fc=1
+test_cases:
+- expected_values:
+    X7_OIL_TEMP_ALT: 84.1
+  response: 612F1056257C30349
+- expected_values:
+    X7_OIL_TEMP_ALT: 102.1
+  response: 612F1056257C303FD
+- expected_values:
+    X7_OIL_TEMP_ALT: 103
+  response: 612F1056257C30406
+- expected_values:
+    X7_OIL_TEMP_ALT: 104.7
+  response: 612F1056257C30417
+- expected_values:
+    X7_OIL_TEMP_ALT: 105.4
+  response: 612F1056257C3041E
+- expected_values:
+    X7_OIL_TEMP_ALT: 105.6
+  response: 612F1056257C30420
+- expected_values:
+    X7_OIL_TEMP_ALT: 105.7
+  response: 612F1056257C30421
+- expected_values:
+    X7_OIL_TEMP_ALT: 125
+  response: 612F1056257C304E2

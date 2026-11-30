@@ -1,0 +1,29 @@
+command_id: 6F1.612.22480C|e=12,fc=1
+test_cases:
+- expected_values:
+    X7_LOAD_TGT: 0
+  response: 612F10562480C0000
+- expected_values:
+    X7_LOAD_TGT: 14.08594
+  response: 612F10562480C0259
+- expected_values:
+    X7_LOAD_TGT: 15.84375
+  response: 612F10562480C02A4
+- expected_values:
+    X7_LOAD_TGT: 16.14844
+  response: 612F10562480C02B1
+- expected_values:
+    X7_LOAD_TGT: 16.19531
+  response: 612F10562480C02B3
+- expected_values:
+    X7_LOAD_TGT: 16.5
+  response: 612F10562480C02C0
+- expected_values:
+    X7_LOAD_TGT: 16.71094
+  response: 612F10562480C02C9
+- expected_values:
+    X7_LOAD_TGT: 18.49219
+  response: 612F10562480C0315
+- expected_values:
+    X7_LOAD_TGT: 20.88281
+  response: 612F10562480C037B

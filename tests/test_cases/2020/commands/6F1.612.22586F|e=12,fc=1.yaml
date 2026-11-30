@@ -1,0 +1,32 @@
+command_id: 6F1.612.22586F|e=12,fc=1
+test_cases:
+- expected_values:
+    X7_EOP: 0.886
+  response: 612F10562586F0376
+- expected_values:
+    X7_EOP: 3.022
+  response: 612F10562586F0BCE
+- expected_values:
+    X7_EOP: 3.034
+  response: 612F10562586F0BDA
+- expected_values:
+    X7_EOP: 3.075
+  response: 612F10562586F0C03
+- expected_values:
+    X7_EOP: 3.076
+  response: 612F10562586F0C04
+- expected_values:
+    X7_EOP: 3.081
+  response: 612F10562586F0C09
+- expected_values:
+    X7_EOP: 3.091
+  response: 612F10562586F0C13
+- expected_values:
+    X7_EOP: 3.106
+  response: 612F10562586F0C22
+- expected_values:
+    X7_EOP: 3.114
+  response: 612F10562586F0C2A
+- expected_values:
+    X7_EOP: 3.124
+  response: 612F10562586F0C34

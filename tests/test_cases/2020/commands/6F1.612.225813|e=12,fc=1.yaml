@@ -1,0 +1,23 @@
+command_id: 6F1.612.225813|e=12,fc=1
+test_cases:
+- expected_values:
+    X7_LOAD: 14.25
+  response: 612F10462581313
+- expected_values:
+    X7_LOAD: 15
+  response: 612F10462581314
+- expected_values:
+    X7_LOAD: 15.75
+  response: 612F10462581315
+- expected_values:
+    X7_LOAD: 16.5
+  response: 612F10462581316
+- expected_values:
+    X7_LOAD: 17.25
+  response: 612F10462581317
+- expected_values:
+    X7_LOAD: 20.25
+  response: 612F1046258131B
+- expected_values:
+    X7_LOAD: 39.75
+  response: 612F10462581335
