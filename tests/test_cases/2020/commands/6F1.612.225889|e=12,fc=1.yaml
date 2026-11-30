@@ -4,26 +4,8 @@ test_cases:
     X7_LAMBDA_6F1: 0.9341
   response: 612F1056258890EF2
 - expected_values:
-    X7_LAMBDA_6F1: 0.97804
-  response: 612F1056258890FA6
-- expected_values:
-    X7_LAMBDA_6F1: 0.98097
-  response: 612F1056258890FB2
-- expected_values:
-    X7_LAMBDA_6F1: 0.9817
-  response: 612F1056258890FB5
-- expected_values:
-    X7_LAMBDA_6F1: 0.98317
-  response: 612F1056258890FBB
-- expected_values:
-    X7_LAMBDA_6F1: 0.9839
-  response: 612F1056258890FBE
-- expected_values:
-    X7_LAMBDA_6F1: 0.98512
-  response: 612F1056258890FC3
-- expected_values:
-    X7_LAMBDA_6F1: 0.99318
-  response: 612F1056258890FE4
+    X7_LAMBDA_6F1: 0.99904
+  response: 612F1056258890FFC
 - expected_values:
     X7_LAMBDA_6F1: 1.01198
   response: 612F1056258891031

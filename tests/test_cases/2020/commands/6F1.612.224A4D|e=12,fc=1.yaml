@@ -4,26 +4,5 @@ test_cases:
     X7_IGN_TIMING_4: 0.1
   response: 612F105624A4D0001
 - expected_values:
-    X7_IGN_TIMING_4: 1.4
-  response: 612F105624A4D000E
-- expected_values:
-    X7_IGN_TIMING_4: 2.5
-  response: 612F105624A4D0019
-- expected_values:
-    X7_IGN_TIMING_4: 2.9
-  response: 612F105624A4D001D
-- expected_values:
-    X7_IGN_TIMING_4: 3.2
-  response: 612F105624A4D0020
-- expected_values:
-    X7_IGN_TIMING_4: 4.6
-  response: 612F105624A4D002E
-- expected_values:
-    X7_IGN_TIMING_4: 5.5
-  response: 612F105624A4D0037
-- expected_values:
-    X7_IGN_TIMING_4: 6.9
-  response: 612F105624A4D0045
-- expected_values:
-    X7_IGN_TIMING_4: 7.3
-  response: 612F105624A4D0049
+    X7_IGN_TIMING_4: -10.1
+  response: 612F105624A4DFF9B

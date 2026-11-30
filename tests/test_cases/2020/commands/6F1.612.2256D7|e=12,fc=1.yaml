@@ -1,8 +1,11 @@
 command_id: 6F1.612.2256D7|e=12,fc=1
 test_cases:
 - expected_values:
+    X7_FRP: 178.52
+  response: 612F1056256D722DE
+- expected_values:
     X7_FRP: 179.2
   response: 612F1056256D72300
 - expected_values:
-    X7_FRP: 230.22
-  response: 612F1056256D72CF7
+    X7_FRP: 348.06
+  response: 612F1056256D743FB

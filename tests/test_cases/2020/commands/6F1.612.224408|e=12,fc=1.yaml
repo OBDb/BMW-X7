@@ -1,6 +1,15 @@
 command_id: 6F1.612.224408|e=12,fc=1
 test_cases:
 - expected_values:
+    X7_EOT_DME_K: 44.35
+  response: 612F1056244080C67
+- expected_values:
+    X7_EOT_DME_K: 51.45
+  response: 612F1056244080CAE
+- expected_values:
+    X7_EOT_DME_K: 54.95
+  response: 612F1056244080CD1
+- expected_values:
     X7_EOT_DME_K: 84.25
   response: 612F1056244080DF6
 - expected_values:

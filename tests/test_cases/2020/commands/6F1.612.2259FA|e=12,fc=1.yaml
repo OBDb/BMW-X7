@@ -16,6 +16,12 @@ test_cases:
     X7_IGN_ANGLE: 6
   response: 612F1046259FA08
 - expected_values:
+    X7_IGN_ANGLE: -36
+  response: 612F1046259FAD0
+- expected_values:
+    X7_IGN_ANGLE: -12.75
+  response: 612F1046259FAEF
+- expected_values:
     X7_IGN_ANGLE: -2.25
   response: 612F1046259FAFD
 - expected_values:
