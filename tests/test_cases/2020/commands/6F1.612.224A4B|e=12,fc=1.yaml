@@ -4,6 +4,9 @@ test_cases:
     X7_LOAD_2: 0
   response: 612F104624A4B00
 - expected_values:
+    X7_LOAD_2: 13.33333
+  response: 612F104624A4B22
+- expected_values:
     X7_LOAD_2: 13.72549
   response: 612F104624A4B23
 - expected_values:
@@ -21,3 +24,6 @@ test_cases:
 - expected_values:
     X7_LOAD_2: 18.03922
   response: 612F104624A4B2E
+- expected_values:
+    X7_LOAD_2: 52.94118
+  response: 612F104624A4B87

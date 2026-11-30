@@ -5,3 +5,8 @@ test_cases:
   response: |-
     612F1100762558E0001
     612F12196E8FFFFFFFF
+- expected_values:
+    X7_ODO_DME: 104169
+  response: |-
+    612F1100762558E0001
+    612F12196E9FFFFFFFF

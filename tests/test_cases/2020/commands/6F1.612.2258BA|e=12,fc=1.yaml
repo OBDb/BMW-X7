@@ -4,6 +4,9 @@ test_cases:
     X7_CRANK_TQ: 0
   response: 612F1056258BA0000
 - expected_values:
+    X7_CRANK_TQ: 32.1
+  response: 612F1056258BA0141
+- expected_values:
     X7_CRANK_TQ: 34.2
   response: 612F1056258BA0156
 - expected_values:
@@ -24,3 +27,6 @@ test_cases:
 - expected_values:
     X7_CRANK_TQ: 44.5
   response: 612F1056258BA01BD
+- expected_values:
+    X7_CRANK_TQ: 104.5
+  response: 612F1056258BA0415

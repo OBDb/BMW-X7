@@ -1,8 +1,14 @@
 command_id: 6F1.612.2257C3|e=12,fc=1
 test_cases:
 - expected_values:
+    X7_OIL_TEMP_ALT: 83.8
+  response: 612F1056257C30346
+- expected_values:
     X7_OIL_TEMP_ALT: 84.1
   response: 612F1056257C30349
+- expected_values:
+    X7_OIL_TEMP_ALT: 84.2
+  response: 612F1056257C3034A
 - expected_values:
     X7_OIL_TEMP_ALT: 102.1
   response: 612F1056257C303FD

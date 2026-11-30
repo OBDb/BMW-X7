@@ -4,29 +4,11 @@ test_cases:
     X7_MAP: 73.24219
   response: 612F105624A2D249F
 - expected_values:
-    X7_MAP: 73.53125
-  response: 612F105624A2D24C4
-- expected_values:
-    X7_MAP: 73.6875
-  response: 612F105624A2D24D8
-- expected_values:
-    X7_MAP: 73.72656
-  response: 612F105624A2D24DD
-- expected_values:
-    X7_MAP: 73.75
-  response: 612F105624A2D24E0
-- expected_values:
-    X7_MAP: 73.77344
-  response: 612F105624A2D24E3
-- expected_values:
     X7_MAP: 73.8125
   response: 612F105624A2D24E8
 - expected_values:
     X7_MAP: 74.09375
   response: 612F105624A2D250C
 - expected_values:
-    X7_MAP: 75.54688
-  response: 612F105624A2D25C6
-- expected_values:
-    X7_MAP: 82.47656
-  response: 612F105624A2D293D
+    X7_MAP: 82.27344
+  response: 612F105624A2D2923

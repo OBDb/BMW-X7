@@ -10,6 +10,15 @@ test_cases:
     X7_ENG_TQ_6F1: 6
   response: 618F10562442F0006
 - expected_values:
+    X7_ENG_TQ_6F1: 58
+  response: 618F10562442F003A
+- expected_values:
+    X7_ENG_TQ_6F1: 63
+  response: 618F10562442F003F
+- expected_values:
+    X7_ENG_TQ_6F1: 65523
+  response: 618F10562442FFFF3
+- expected_values:
     X7_ENG_TQ_6F1: 65533
   response: 618F10562442FFFFD
 - expected_values:

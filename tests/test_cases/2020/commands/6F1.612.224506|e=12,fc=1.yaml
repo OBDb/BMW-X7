@@ -4,8 +4,8 @@ test_cases:
     X7_OIL_TEMP: 10.05
   response: 612F1056245060B10
 - expected_values:
-    X7_OIL_TEMP: 818.05
-  response: 612F1056245062AA0
+    X7_OIL_TEMP: 2362.45
+  response: 612F10562450666F4
 - expected_values:
-    X7_OIL_TEMP: 2446.45
-  response: 612F1056245066A3C
+    X7_OIL_TEMP: 2552.85
+  response: 612F1056245066E64

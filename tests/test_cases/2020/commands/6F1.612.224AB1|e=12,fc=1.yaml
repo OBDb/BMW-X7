@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     X7_VSS2: 0
   response: 612F105624AB10000
+- expected_values:
+    X7_VSS2: 5.5
+  response: 612F105624AB10226
+- expected_values:
+    X7_VSS2: 20.07
+  response: 612F105624AB107D7

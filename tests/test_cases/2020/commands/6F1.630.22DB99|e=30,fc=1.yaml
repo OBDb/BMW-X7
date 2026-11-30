@@ -7,6 +7,12 @@ test_cases:
     X7_STEER_TQ: 0.00781
   response: 630F10662DB99000100
 - expected_values:
+    X7_STEER_TQ: -1.80469
+  response: 630F10662DB99FF1900
+- expected_values:
+    X7_STEER_TQ: -0.67969
+  response: 630F10662DB99FFA900
+- expected_values:
     X7_STEER_TQ: -0.03906
   response: 630F10662DB99FFFB00
 - expected_values:

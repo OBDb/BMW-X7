@@ -4,6 +4,12 @@ test_cases:
     X7_EOT_6F1: 32
   response: 612F1056244020040
 - expected_values:
+    X7_EOT_6F1: 55
+  response: 612F105624402006E
+- expected_values:
+    X7_EOT_6F1: 59
+  response: 612F1056244020076
+- expected_values:
     X7_EOT_6F1: 84
   response: 612F10562440200A8
 - expected_values:
