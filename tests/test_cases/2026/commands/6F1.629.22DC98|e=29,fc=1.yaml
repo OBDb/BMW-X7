@@ -1,11 +1,11 @@
 command_id: 6F1.629.22DC98|e=29,fc=1
 test_cases:
 - expected_values:
-    X7_TPMS_BAT_FL: 23040
+    X7_TPMS_BAT_FL: 90
     X7_TPMS_POS_FL: 211
     X7_TPMS_RX_FL: 100
-    X7_TP_FL: -8.951
-    X7_TP_SET_FL: -8.951
+    X7_TP_FL: 2.525
+    X7_TP_SET_FL: 2.525
     X7_TT_FL: 51
   response: |-
     629F1101B62DC982640
@@ -14,11 +14,11 @@ test_cases:
     629F12356005A000000
     629F12400020223
 - expected_values:
-    X7_TPMS_BAT_FL: 23040
+    X7_TPMS_BAT_FL: 90
     X7_TPMS_POS_FL: 211
     X7_TPMS_RX_FL: 100
-    X7_TP_FL: -8.951
-    X7_TP_SET_FL: -8.951
+    X7_TP_FL: 2.525
+    X7_TP_SET_FL: 2.525
     X7_TT_FL: 51
   response: |-
     629F1101B62DC982640
@@ -27,11 +27,11 @@ test_cases:
     629F1232D005A000000
     629F12400020203
 - expected_values:
-    X7_TPMS_BAT_FL: 23040
+    X7_TPMS_BAT_FL: 90
     X7_TPMS_POS_FL: 211
     X7_TPMS_RX_FL: 100
-    X7_TP_FL: -8.951
-    X7_TP_SET_FL: -8.951
+    X7_TP_FL: 2.525
+    X7_TP_SET_FL: 2.525
     X7_TT_FL: 51
   response: |-
     629F1101B62DC982640
@@ -40,11 +40,11 @@ test_cases:
     629F1231F005A000000
     629F12401020223
 - expected_values:
-    X7_TPMS_BAT_FL: 23040
+    X7_TPMS_BAT_FL: 90
     X7_TPMS_POS_FL: 211
     X7_TPMS_RX_FL: 100
-    X7_TP_FL: -8.951
-    X7_TP_SET_FL: 0.52
+    X7_TP_FL: 2.525
+    X7_TP_SET_FL: 2.05
     X7_TT_FL: 54
   response: |-
     629F1101B62DC982640
@@ -53,11 +53,11 @@ test_cases:
     629F12356005A000000
     629F12400020603
 - expected_values:
-    X7_TPMS_BAT_FL: 23040
+    X7_TPMS_BAT_FL: 90
     X7_TPMS_POS_FL: 211
     X7_TPMS_RX_FL: 100
-    X7_TP_FL: 3.85
-    X7_TP_SET_FL: 0.52
+    X7_TP_FL: 2.575
+    X7_TP_SET_FL: 2.05
     X7_TT_FL: 54
   response: |-
     629F1101B62DC982640
@@ -66,11 +66,11 @@ test_cases:
     629F12318005A000000
     629F12402020303
 - expected_values:
-    X7_TPMS_BAT_FL: 23040
+    X7_TPMS_BAT_FL: 90
     X7_TPMS_POS_FL: 211
     X7_TPMS_RX_FL: 100
-    X7_TP_FL: 3.85
-    X7_TP_SET_FL: 0.52
+    X7_TP_FL: 2.575
+    X7_TP_SET_FL: 2.05
     X7_TT_FL: 54
   response: |-
     629F1101B62DC982640
@@ -79,11 +79,11 @@ test_cases:
     629F12318005A000000
     629F12404020303
 - expected_values:
-    X7_TPMS_BAT_FL: 23040
+    X7_TPMS_BAT_FL: 90
     X7_TPMS_POS_FL: 211
     X7_TPMS_RX_FL: 100
-    X7_TP_FL: 3.85
-    X7_TP_SET_FL: 3.85
+    X7_TP_FL: 2.575
+    X7_TP_SET_FL: 2.575
     X7_TT_FL: 54
   response: |-
     629F1101B62DC982640
@@ -92,10 +92,11 @@ test_cases:
     629F1232F005A000000
     629F12400020303
 - expected_values:
-    X7_TPMS_BAT_FL: 23040
+    X7_TPMS_BAT_FL: 90
     X7_TPMS_POS_FL: 211
     X7_TPMS_RX_FL: 100
-    X7_TP_SET_FL: 10.25
+    X7_TP_FL: 2.6
+    X7_TP_SET_FL: 2.6
     X7_TT_FL: 56
   response: |-
     629F1101B62DC982640
@@ -104,10 +105,11 @@ test_cases:
     629F123FF005A000000
     629F12400020303
 - expected_values:
-    X7_TPMS_BAT_FL: 23040
+    X7_TPMS_BAT_FL: 90
     X7_TPMS_POS_FL: 211
     X7_TPMS_RX_FL: 100
-    X7_TP_SET_FL: 10.25
+    X7_TP_FL: 2.625
+    X7_TP_SET_FL: 2.6
     X7_TT_FL: 58
   response: |-
     629F1101B62DC982640
@@ -116,10 +118,11 @@ test_cases:
     629F123FF005A000000
     629F12400020003
 - expected_values:
-    X7_TPMS_BAT_FL: 23040
+    X7_TPMS_BAT_FL: 90
     X7_TPMS_POS_FL: 211
     X7_TPMS_RX_FL: 100
-    X7_TP_SET_FL: 16.65
+    X7_TP_FL: 2.625
+    X7_TP_SET_FL: 2.625
     X7_TT_FL: 58
   response: |-
     629F1101B62DC982640
