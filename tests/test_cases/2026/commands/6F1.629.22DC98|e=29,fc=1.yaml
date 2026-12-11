@@ -109,6 +109,19 @@ test_cases:
     X7_TPMS_POS_FL: 211
     X7_TPMS_RX_FL: 100
     X7_TP_FL: 2.625
+    X7_TP_SET_FL: 2.525
+    X7_TT_FL: 58
+  response: |-
+    629F1101B62DC982640
+    629F12163A9D30A413A
+    629F12209DD013E6400
+    629F1232A005A000000
+    629F12401020223
+- expected_values:
+    X7_TPMS_BAT_FL: 90
+    X7_TPMS_POS_FL: 211
+    X7_TPMS_RX_FL: 100
+    X7_TP_FL: 2.625
     X7_TP_SET_FL: 2.6
     X7_TT_FL: 58
   response: |-
