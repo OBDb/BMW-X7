@@ -1,6 +1,18 @@
 command_id: 6F1.612.224423|e=12,fc=1,f=2019-
 test_cases:
 - expected_values:
+    X7_OIL_P_REGULATOR_D: 0.14216
+  response: 612F1056244231232
+- expected_values:
+    X7_OIL_P_REGULATOR_D: 0.14286
+  response: 612F1056244231249
+- expected_values:
+    X7_OIL_P_REGULATOR_D: 0.14322
+  response: 612F1056244231255
+- expected_values:
+    X7_OIL_P_REGULATOR_D: 0.14505
+  response: 612F1056244231291
+- expected_values:
     X7_OIL_P_REGULATOR_D: 0.15574
   response: 612F10562442313EF
 - expected_values:

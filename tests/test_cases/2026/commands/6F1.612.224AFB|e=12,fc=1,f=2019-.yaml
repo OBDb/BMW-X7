@@ -10,3 +10,18 @@ test_cases:
   response: |-
     612F11007624AFB0015
     612F1211404
+- expected_values:
+    X7_AAT_3_19_DEGREES: 0.03204
+  response: |-
+    612F11007624AFB0015
+    612F1211E86
+- expected_values:
+    X7_AAT_3_19_DEGREES: 0.03204
+  response: |-
+    612F11007624AFB0015
+    612F1211F84
+- expected_values:
+    X7_AAT_3_19_DEGREES: 0.03204
+  response: |-
+    612F11007624AFB0015
+    612F121214F

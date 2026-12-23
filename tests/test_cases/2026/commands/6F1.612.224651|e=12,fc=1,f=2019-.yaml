@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     X7_WASTEGATE_CTRL_DUTY: 39.15405
   response: 612F105624651643C
+- expected_values:
+    X7_WASTEGATE_CTRL_DUTY: 39.16016
+  response: 612F1056246516440
