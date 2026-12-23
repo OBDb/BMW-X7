@@ -209,7 +209,7 @@
   "signals": [
     {"id": "X7_REMAINING_DIST", "path": "Engine", "fmt": { "len": 16, "max": 327670, "min": -327680, "mul": 10, "sign": true, "unit": "scalar" }, "name": "Remaining distance derived from fuel consumption"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4412"}, "freq": 3600, "filter": { "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4412"}, "freq": 3600, "filter": { "from": 2019 }, "dbgfilter": { "to": 2025, "from": 2027 },
   "signals": [
     {"id": "X7_OIL_LIFE", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Oil life"}
   ]},
@@ -293,7 +293,7 @@
   "signals": [
     {"id": "X7_EFFECTIVE_ENG_POWER", "path": "Engine", "fmt": { "len": 16, "max": 999, "mul": 125, "div": 8192, "unit": "scalar" }, "name": "Effective engine power"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4521"}, "freq": 1, "filter": { "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4521"}, "freq": 1, "filter": { "from": 2019 }, "dbgfilter": { "to": 2025, "from": 2027 },
   "signals": [
     {"id": "X7_FUEL_MASS_FLOW", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "kilogramsPerHour" }, "name": "Fuel mass flow"}
   ]},
@@ -501,7 +501,7 @@
   "signals": [
     {"id": "X7_VEH_LATERAL_ACCEL", "path": "Engine", "fmt": { "len": 16, "max": 51.19, "min": -51.2, "div": 640, "sign": true, "unit": "metersPerSecondSquared" }, "name": "Vehicle lateral acceleration"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "48D0"}, "freq": 30, "filter": { "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "48D0"}, "freq": 30, "filter": { "from": 2019 }, "dbgfilter": { "to": 2025, "from": 2027 },
   "signals": [
     {"id": "X7_ESTIMATED_DIST_UNTIL", "path": "Engine", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "kilometers" }, "name": "Estimated distance until the gasoline particulate filter is full of ash"}
   ]},
@@ -709,7 +709,7 @@
   "signals": [
     {"id": "X7_AAT_3_19_DEGREES", "path": "Engine", "fmt": { "len": 16, "max": 99.99, "mul": 25, "div": 16384, "unit": "percent" }, "name": "Ambient temperature between 3 and 19 degrees"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4AFC"}, "freq": 5, "filter": { "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4AFC"}, "freq": 5, "filter": { "from": 2019 }, "dbgfilter": { "to": 2025, "from": 2027 },
   "signals": [
     {"id": "X7_AAT_20_29_DEGREES", "path": "Engine", "fmt": { "len": 16, "max": 99.99, "mul": 25, "div": 16384, "unit": "percent" }, "name": "Ambient temperature between 20 and 29 degrees"}
   ]},
@@ -785,11 +785,11 @@
   "signals": [
     {"id": "X7_CYL_SPECIFIC_ANGULAR_4", "path": "Engine", "fmt": { "len": 16, "max": 2047, "min": -2048, "div": 16, "sign": true, "unit": "scalar" }, "name": "Cylinder-specific angular acceleration, cylinder 4"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4B54"}, "freq": 1, "filter": { "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4B54"}, "freq": 1, "filter": { "from": 2019 }, "dbgfilter": { "to": 2025, "from": 2027 },
   "signals": [
     {"id": "X7_CYL_SPECIFIC_ANGULAR_5", "path": "Engine", "fmt": { "len": 16, "max": 2047, "min": -2048, "div": 16, "sign": true, "unit": "scalar" }, "name": "Cylinder-specific angular acceleration, cylinder 5"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4B55"}, "freq": 1, "filter": { "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4B55"}, "freq": 1, "filter": { "from": 2019 }, "dbgfilter": { "to": 2025, "from": 2027 },
   "signals": [
     {"id": "X7_CYL_SPECIFIC_ANGULAR_6", "path": "Engine", "fmt": { "len": 16, "max": 2047, "min": -2048, "div": 16, "sign": true, "unit": "scalar" }, "name": "Cylinder-specific angular acceleration, cylinder 6"}
   ]},
@@ -805,7 +805,7 @@
   "signals": [
     {"id": "X7_CYL_SPECIFIC_ANGULAR_9", "path": "Engine", "fmt": { "len": 16, "max": 2047, "min": -2048, "div": 16, "sign": true, "unit": "scalar" }, "name": "Cylinder-specific angular acceleration, cylinder 9"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4B65"}, "freq": 1, "filter": { "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4B65"}, "freq": 1, "filter": { "from": 2019 }, "dbgfilter": { "to": 2025, "from": 2027 },
   "signals": [
     {"id": "X7_CYL_SPECIFIC_ANGULAR_10", "path": "Engine", "fmt": { "len": 16, "max": 2047, "min": -2048, "div": 16, "sign": true, "unit": "scalar" }, "name": "Cylinder-specific angular acceleration, cylinder 10"}
   ]},

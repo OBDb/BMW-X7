@@ -10,3 +10,18 @@ test_cases:
   response: |-
     612F11007624AF50000
     612F1215DEA
+- expected_values:
+    X7_GEARBOX_T_BELOW_80: 0
+  response: |-
+    612F11007624AF50000
+    612F1215DFD
+- expected_values:
+    X7_GEARBOX_T_BELOW_80: 0
+  response: |-
+    612F11007624AF50000
+    612F1215DFF
+- expected_values:
+    X7_GEARBOX_T_BELOW_80: 0
+  response: |-
+    612F11007624AF50000
+    612F1215E02

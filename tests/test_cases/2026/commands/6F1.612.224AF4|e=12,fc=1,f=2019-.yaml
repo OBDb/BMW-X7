@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     X7_T_ABOVE_150_DEGREES: 8.68073
   response: 612F105624AF41639
+- expected_values:
+    X7_T_ABOVE_150_DEGREES: 8.68225
+  response: 612F105624AF4163A
+- expected_values:
+    X7_T_ABOVE_150_DEGREES: 8.68378
+  response: 612F105624AF4163B

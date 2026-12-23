@@ -1,17 +1,14 @@
 command_id: 6F1.612.224308|e=12,fc=1,f=2019-
 test_cases:
 - expected_values:
-    X7_ELEC_WATER_PMP_TGT: 30
-  response: 612F1056243081E2A
+    X7_ELEC_WATER_PMP_TGT: 28
+  response: 612F1056243081C8B
 - expected_values:
-    X7_ELEC_WATER_PMP_TGT: 30
-  response: 612F1056243081E92
+    X7_ELEC_WATER_PMP_TGT: 29
+  response: 612F1056243081D24
 - expected_values:
     X7_ELEC_WATER_PMP_TGT: 30
   response: 612F1056243081EED
 - expected_values:
     X7_ELEC_WATER_PMP_TGT: 31
   response: 612F1056243081F24
-- expected_values:
-    X7_ELEC_WATER_PMP_TGT: 31
-  response: 612F1056243081F49

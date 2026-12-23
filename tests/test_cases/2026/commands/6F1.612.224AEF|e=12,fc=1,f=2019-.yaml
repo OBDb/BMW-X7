@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X7_ENG_T_ABOVE_125: 7.18689
   response: 612F105624AEF1266
+- expected_values:
+    X7_ENG_T_ABOVE_125: 7.18842
+  response: 612F105624AEF1267
