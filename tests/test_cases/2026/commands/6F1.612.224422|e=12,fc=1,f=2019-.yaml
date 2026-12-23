@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X7_OIL_P_REGULATOR_I: 0.00885
   response: 612F1056244220122
+- expected_values:
+    X7_OIL_P_REGULATOR_I: 0.00998
+  response: 612F1056244220147
