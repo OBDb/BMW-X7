@@ -1,6 +1,11 @@
 command_id: 6F1.612.224403|e=12,fc=1,f=2019-
 test_cases:
 - expected_values:
+    X7_FUEL_CONS_SINCE_LAST: 1.15625
+  response: |-
+    612F110076244030000
+    612F1212500
+- expected_values:
     X7_FUEL_CONS_SINCE_LAST: 5.40894
   response: |-
     612F110076244030000

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X7_KILOMETERS_OIL: 34160
   response: 612F1056244040D58
+- expected_values:
+    X7_KILOMETERS_OIL: 122900
+  response: 612F1056244043002
