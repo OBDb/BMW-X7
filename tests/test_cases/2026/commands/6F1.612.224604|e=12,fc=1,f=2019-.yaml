@@ -1,0 +1,7 @@
+command_id: 6F1.612.224604|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X7_OUTPUT_CURRENT: 1.875
+  response: |-
+    612F11007624604000F
+    612F121EB63

@@ -1,0 +1,8 @@
+command_id: 6F1.612.224651|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X7_WASTEGATE_CTRL_DUTY: 39.14642
+  response: 612F1056246516437
+- expected_values:
+    X7_WASTEGATE_CTRL_DUTY: 39.15405
+  response: 612F105624651643C

@@ -1,0 +1,7 @@
+command_id: 6F1.612.224606|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X7_BAT_CURRENT: -200
+  response: |-
+    612F110076246060000
+    612F1216EB5

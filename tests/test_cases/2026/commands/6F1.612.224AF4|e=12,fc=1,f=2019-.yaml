@@ -1,0 +1,8 @@
+command_id: 6F1.612.224AF4|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X7_T_ABOVE_150_DEGREES: 8.6792
+  response: 612F105624AF41638
+- expected_values:
+    X7_T_ABOVE_150_DEGREES: 8.68073
+  response: 612F105624AF41639

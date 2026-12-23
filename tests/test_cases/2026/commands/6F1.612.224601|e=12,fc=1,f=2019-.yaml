@@ -1,0 +1,7 @@
+command_id: 6F1.612.224601|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X7_TGT_THROTTLE_VLV_ANG: 0
+  response: |-
+    612F110076246010000
+    612F121004E

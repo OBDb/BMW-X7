@@ -1,0 +1,5 @@
+command_id: 6F1.612.224526|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X7_TGT_HOMOGENEOUS_FUEL_5: 0.02119
+  response: 612F1056245260001
