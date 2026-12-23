@@ -1,0 +1,7 @@
+command_id: 6F1.612.224A9D|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X7_MULTIPLICATIVE: 0
+  response: |-
+    612F11007624A9D0000
+    612F12101A7

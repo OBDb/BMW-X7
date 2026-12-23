@@ -1,0 +1,11 @@
+command_id: 6F1.612.224535|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X7_INJ_MODE_CYL_6: 251
+  response: 612F105624535FB10
+- expected_values:
+    X7_INJ_MODE_CYL_6: 251
+  response: 612F105624535FB13
+- expected_values:
+    X7_INJ_MODE_CYL_6: 251
+  response: 612F105624535FB33

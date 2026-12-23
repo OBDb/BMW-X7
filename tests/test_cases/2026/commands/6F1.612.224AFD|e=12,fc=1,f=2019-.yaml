@@ -1,0 +1,5 @@
+command_id: 6F1.612.224AFD|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X7_AAT_30_39_DEGREES: 0
+  response: 612F105624AFD0000
